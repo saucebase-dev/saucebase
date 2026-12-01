@@ -53,6 +53,14 @@ Every module works on both Vue and React.
 
 A module is a Composer package. Installing it puts its code in your app's `modules/` folder: models, migrations, controllers, pages, tests and the agent's guidelines. From then on the code is yours. Change a field, a page or a rule by editing the file, with nothing in `vendor/` to work around. Updates are there when you want them, not forced on you.
 
+### Templates
+
+A template is a whole product built from modules: its pages, plans, landing page and look, ready to change.
+
+| Template | What it is |
+| --- | --- |
+| [Chat](https://github.com/saucebase-dev/chat) | An AI chat product with Free and Pro plans, on AI Chat, Billing and Themes: `saucebase new my-chat --template=saucebase/chat` |
+
 ## Install
 
 ```bash
