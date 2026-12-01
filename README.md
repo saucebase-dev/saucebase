@@ -45,6 +45,7 @@ Pick the ones your product needs when you install, or add them later.
 | [Roadmap](https://github.com/saucebase-dev/roadmap) | A public roadmap with feature requests, upvotes, comments and team replies |
 | [Coming Soon](https://github.com/saucebase-dev/coming-soon) | A coming soon page that keeps visitors out while you build |
 | [Themes](https://github.com/saucebase-dev/themes) | A visual theme editor for colours, fonts, radius and shadows, with live preview |
+| [AI Chat](https://github.com/saucebase-dev/ai-chat) | A streaming AI chat with conversation history, web search, image generation and monthly limits per plan, on OpenAI, Anthropic, Gemini and more |
 
 Every module works on both Vue and React.
 
