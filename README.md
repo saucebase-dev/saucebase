@@ -14,12 +14,43 @@
 [![React 19](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)](https://react.dev)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
+**[Live demo](https://demo.saucebase.dev)** · **[Documentation](https://saucebase-dev.github.io/docs/)** · **[Guide for AI agents](https://saucebase-dev.github.io/docs/for-agents.md)**
+
 </div>
 
-Billing, workspaces, a blog and an admin are already built and tested, on a Vue or React UI you own. Every module ships Laravel Boost guidelines and skills, so Claude Code, Cursor or any agent builds on them correctly from the first prompt.
+Saucebase is a modular Laravel SaaS starter kit. Sign-in, Stripe billing, a blog, an admin panel and the rest of what every SaaS needs are already built and tested, on a Vue or React UI you own. You add features as modules, and their code lands in your app to change as you like.
 
-> [!NOTE]
-> This repository is the **contributor workspace** for developing Saucebase. The framework itself is the [`saucebase/core`](https://github.com/saucebase-dev/core) package, and each module has its own repository. To build an app with Saucebase, use the installer below rather than cloning this repository.
+It is built for working with an AI agent. Every module ships [Laravel Boost](https://github.com/laravel/boost) guidelines and skills, so Claude Code, Cursor or any coding agent knows how each part works and builds on it correctly from the first prompt.
+
+## What you get
+
+- **A Vue 3 or React 19 app** on Inertia.js, Tailwind CSS 4 and shadcn components, with light and dark mode and server-side rendering where search needs it
+- **An admin panel** built on Filament 5, with roles and permissions
+- **Settings** for users (a settings modal) and for the site (admin pages)
+- **Navigation, breadcrumbs, translations and a sitemap**, which modules add to
+- **A Storybook design system** for the UI components, colours and type
+- **Tests from day one**: PHPUnit and Playwright end-to-end tests for every module, PHPStan, Pint and ESLint
+- **One-command install**, running on Docker, native PHP, Laravel Herd or Lerd
+
+## Modules
+
+Pick the ones your product needs when you install, or add them later.
+
+| Module | What it does |
+| --- | --- |
+| [Auth](https://github.com/saucebase-dev/auth) | Login, registration, social login (Google, GitHub), passkeys, magic links, email verification, password reset, impersonation and user admin |
+| [Billing](https://github.com/saucebase-dev/billing) | Stripe checkout, subscriptions, free trials, a pricing page, invoices, plan limits and a revenue dashboard |
+| [Blog](https://github.com/saucebase-dev/blog) | Posts, categories, tags, scheduling, an RSS feed and SEO with structured data |
+| [Announcements](https://github.com/saucebase-dev/announcements) | Site-wide banners, scheduled and targeted at visitors or signed-in users |
+| [Roadmap](https://github.com/saucebase-dev/roadmap) | A public roadmap with feature requests, upvotes, comments and team replies |
+| [Coming Soon](https://github.com/saucebase-dev/coming-soon) | A coming soon page that keeps visitors out while you build |
+| [Themes](https://github.com/saucebase-dev/themes) | A visual theme editor for colours, fonts, radius and shadows, with live preview |
+
+Every module works on both Vue and React.
+
+### How modules work
+
+A module is a Composer package. Installing it puts its code in your app's `modules/` folder: models, migrations, controllers, pages, tests and the agent's guidelines. From then on the code is yours. Change a field, a page or a rule by editing the file, with nothing in `vendor/` to work around. Updates are there when you want them, not forced on you.
 
 ## Install
 
@@ -27,7 +58,7 @@ Billing, workspaces, a blog and an admin are already built and tested, on a Vue 
 curl -fsSL https://install.saucebase.dev | bash
 ```
 
-It installs PHP and Composer if they are missing, then asks how to run the app (Docker, native PHP or Laravel Herd), Vue or React, and which modules to add.
+It installs PHP and Composer if they are missing, then asks how to run the app (Docker, native PHP, Laravel Herd or Lerd), Vue or React, and which modules to add.
 
 Already have PHP and Composer?
 
@@ -35,7 +66,6 @@ Already have PHP and Composer?
 composer global require saucebase/installer
 saucebase new my-app
 ```
-
 
 ### With an AI agent
 
@@ -51,9 +81,21 @@ the URL to open.
 
 This installs everything with defaults: native PHP, Vue and every module. To choose the environment, framework and modules yourself, run the interactive installer above instead.
 
+Building on an existing Saucebase app? Point your agent at the [agent guide](https://saucebase-dev.github.io/docs/for-agents.md) before it writes code.
+
+## Repositories
+
+| Repository | What it is |
+| --- | --- |
+| [saucebase/core](https://github.com/saucebase-dev/core) | The package every Saucebase app runs on: the starter UI, the module system and the admin panel |
+| [saucebase/installer](https://github.com/saucebase-dev/installer) | The `saucebase` CLI that creates and sets up apps |
+| [install](https://github.com/saucebase-dev/install) | The one-line install script behind `install.saucebase.dev` |
+| [laravel-playwright](https://github.com/saucebase-dev/laravel-playwright) | Playwright end-to-end testing for Laravel: factories, Artisan, config overrides and time travel |
+| This repository | The contributor workspace (below) |
+
 ## Contributing
 
-This repository is the contributor workspace: clone it to work on [`saucebase/core`](https://github.com/saucebase-dev/core), the modules, or the app itself. Setup and workflow are in [CONTRIBUTING.md](CONTRIBUTING.md).
+This repository is the contributor workspace: clone it to work on [`saucebase/core`](https://github.com/saucebase-dev/core), the modules, or the app itself. To build an app with Saucebase, use the installer above rather than cloning it. Setup and workflow are in [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License
 

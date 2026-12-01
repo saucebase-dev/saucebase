@@ -2,7 +2,7 @@
     "$schema": "https://getcomposer.org/schema.json",
     "name": "saucebase/saucebase",
     "type": "project",
-    "description": "A complete modular Laravel foundation for building SaaS applications.",
+    "description": "The AI-ready Laravel SaaS starter kit: auth, Stripe billing, blog, admin panel and more as modules you own, on Vue or React with Inertia, Tailwind CSS and shadcn. Every module ships Laravel Boost guidelines, so Claude Code, Cursor or any AI agent builds on it correctly.",
     "license": "MIT",
     "require": {
         "php": "^8.4",
@@ -122,11 +122,28 @@
         }
     ],
     "keywords": [
-        "laravel starter kit",
-        "laravel boilerplate",
-        "saas starter kit",
-        "saas boilerplate"
+        "laravel",
+        "laravel-starter-kit",
+        "laravel-saas",
+        "saas",
+        "saas-boilerplate",
+        "saas-starter-kit",
+        "saas-template",
+        "starter-kit",
+        "boilerplate",
+        "inertiajs",
+        "vuejs",
+        "reactjs",
+        "typescript",
+        "tailwindcss",
+        "shadcn",
+        "filament",
+        "stripe",
+        "ai-agents",
+        "laravel-boost",
+        "claude-code"
     ],
+    "homepage": "https://saucebase-dev.github.io/docs/",
     "repositories": [
         {
             "type": "path",
