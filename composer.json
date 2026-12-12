@@ -143,7 +143,7 @@
         "laravel-boost",
         "claude-code"
     ],
-    "homepage": "https://saucebase-dev.github.io/docs/",
+    "homepage": "https://docs.saucebase.dev/",
     "repositories": [
         {
             "type": "path",

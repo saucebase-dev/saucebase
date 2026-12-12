@@ -232,7 +232,7 @@
             </div>
 
             <p class="text-center mt-10" style="color: var(--muted-foreground)">
-                Need help? See the <a href="https://saucebase-dev.github.io/docs/" style="color: var(--primary)" class="underline hover:opacity-80 transition-opacity">documentation</a>
+                Need help? See the <a href="https://docs.saucebase.dev/" style="color: var(--primary)" class="underline hover:opacity-80 transition-opacity">documentation</a>
             </p>
         </div>
 

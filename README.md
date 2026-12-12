@@ -14,7 +14,7 @@
 [![React 19](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)](https://react.dev)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-**[Documentation](https://saucebase-dev.github.io/docs/)** · **[Guide for AI agents](https://saucebase-dev.github.io/docs/for-agents.md)**
+**[Documentation](https://docs.saucebase.dev/)** · **[Guide for AI agents](https://docs.saucebase.dev/for-agents.md)**
 
 </div>
 
@@ -90,7 +90,7 @@ the URL to open.
 
 This installs everything with defaults: native PHP, Vue and every module. To choose the environment, framework and modules yourself, run the interactive installer above instead.
 
-Building on an existing Saucebase app? Point your agent at the [agent guide](https://saucebase-dev.github.io/docs/for-agents.md) before it writes code.
+Building on an existing Saucebase app? Point your agent at the [agent guide](https://docs.saucebase.dev/for-agents.md) before it writes code.
 
 ## Repositories
 

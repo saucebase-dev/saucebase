@@ -40,7 +40,7 @@ Navigation::add(
 
 Navigation::add(
     'Documentation',
-    'https://saucebase-dev.github.io/docs/',
+    'https://docs.saucebase.dev/',
     function (Section $section) {
         $section->attributes([
             'group' => 'secondary',
