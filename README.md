@@ -14,9 +14,10 @@
 [![React 19](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)](https://react.dev)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-**[Documentation](https://docs.saucebase.dev/)** · **[Guide for AI agents](https://docs.saucebase.dev/for-agents.md)**
-
 </div>
+
+> [!TIP]
+> **Full documentation:** [docs.saucebase.dev](https://docs.saucebase.dev/) · **Guide for AI agents:** [for-agents.md](https://docs.saucebase.dev/for-agents.md)
 
 Saucebase is a modular Laravel SaaS starter kit. Sign-in, Stripe billing, a blog, an admin panel and the rest of what every SaaS needs are already built and tested, on a Vue or React UI you own. You add features as modules, and their code lands in your app to change as you like.
 
@@ -67,7 +68,7 @@ A template is a whole product built from modules: its pages, plans, landing page
 curl -fsSL https://install.saucebase.dev | bash
 ```
 
-It installs PHP and Composer if they are missing, then asks how to run the app (Docker, native PHP, Laravel Herd or Lerd), Vue or React, and which modules to add.
+On macOS or Linux, it installs PHP and Composer if they are missing, then asks how to run the app (Docker or native PHP, plus Laravel Herd or Lerd when you have them), Vue or React, and which modules to add. You need Node.js 22.12 or newer to build the frontend. For Windows and every option, see [Installation](https://docs.saucebase.dev/getting-started/installation/).
 
 Already have PHP and Composer?
 
@@ -82,15 +83,15 @@ Paste this into Claude Code, Cursor or any coding agent:
 
 ```text
 Create a new Saucebase app called my-app. Install the CLI with
-`composer global require saucebase/installer`, then run
+`composer global require saucebase/installer` and make sure Composer's
+global bin folder is on PATH, then run
 `saucebase new my-app --driver=native --stack=vue --all-modules --no-interaction`.
-When it finishes, run `npm install` and `npm run build` in my-app, and tell me
-the URL to open.
+When it finishes, tell me the URL to open and the next steps it printed.
 ```
 
 This installs everything with defaults: native PHP, Vue and every module. To choose the environment, framework and modules yourself, run the interactive installer above instead.
 
-Building on an existing Saucebase app? Point your agent at the [agent guide](https://docs.saucebase.dev/for-agents.md) before it writes code.
+Building on an existing Saucebase app? Point your agent at the [agent guide](https://docs.saucebase.dev/for-agents.md) before it writes code. To give it the core and module guidelines and skills, run `php artisan boost:install`, `php artisan modules:boost`, then `php artisan boost:update` in the app. See [AI agents](https://docs.saucebase.dev/core/ai-agents/).
 
 ## Repositories
 
@@ -109,7 +110,3 @@ This repository is the contributor workspace: clone it to work on [`saucebase/co
 ## License
 
 MIT.
-
----
-
-The documentation is being updated for v3.
