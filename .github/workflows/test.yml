@@ -65,8 +65,22 @@ jobs:
               with:
                   framework: ${{ matrix.framework }}
 
+            # The browsers, per Playwright version: a download under load is what times out.
+            - name: Read the Playwright version
+              id: playwright
+              run: echo "version=$(npx playwright --version | awk '{print $2}')" >> "$GITHUB_OUTPUT"
+
+            - name: Cache Playwright's browsers
+              uses: actions/cache@v6
+              with:
+                  path: ~/.cache/ms-playwright
+                  key: playwright-${{ runner.os }}-${{ steps.playwright.outputs.version }}
+
+            # No --with-deps: the runner image has Chromium's libraries (as in core's workflows).
+            # A no-op when the cache had the browsers.
             - name: Install Playwright
-              run: npx playwright install chromium --with-deps
+              timeout-minutes: 2
+              run: npx playwright install chromium
 
             # Playwright starts the server itself (laravelServer() in playwright.config.ts).
             - name: Prepare E2E environment
