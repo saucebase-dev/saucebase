@@ -68,7 +68,7 @@ jobs:
             # The browsers, per Playwright version: a download under load is what times out.
             - name: Read the Playwright version
               id: playwright
-              run: echo "version=$(npx playwright --version | awk '{print $2}')" >> "$GITHUB_OUTPUT"
+              run: echo "version=$(./node_modules/.bin/playwright --version | awk '{print $2}')" >> "$GITHUB_OUTPUT"
 
             - name: Cache Playwright's browsers
               uses: actions/cache@v6
@@ -80,7 +80,7 @@ jobs:
             # A no-op when the cache had the browsers.
             - name: Install Playwright
               timeout-minutes: 2
-              run: npx playwright install chromium
+              run: ./node_modules/.bin/playwright install chromium
 
             # Playwright starts the server itself (laravelServer() in playwright.config.ts).
             - name: Prepare E2E environment
