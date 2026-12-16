@@ -160,6 +160,14 @@ resolve ... treating it as an external dependency" warnings for the build
 plugins. They are harmless: Vite follows the symlink to load its config, then
 finds the plugins in the app.
 
+The welcome page lists modules from Saucebase's public catalog,
+`https://catalog.saucebase.dev/v1.json`. To work on the catalog, point it at
+your local copy of the website with `VITE_SAUCEBASE_CATALOG_URL` in `.env`,
+for example `https://catalog.saucebase.test/v1.json` (the website's
+`CATALOG_DOMAIN`), then rebuild (`npm run build`, or restart `npm run dev`):
+Vite reads it when it builds. Leave the variable out otherwise. Set but empty,
+the page finds no modules.
+
 ## Working on a module
 
 Clone the module into `modules/`, then follow the install steps in its README
