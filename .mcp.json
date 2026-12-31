@@ -6,11 +6,11 @@
         },
         "playwright": {
             "command": "npx",
-            "args": ["@playwright/mcp@latest"]
+            "args": ["-y", "@playwright/mcp@0.0.88"]
         },
         "shadcnVue": {
             "command": "npx",
-            "args": ["shadcn-vue@latest", "mcp"]
+            "args": ["-y", "shadcn-vue@2.9.0", "mcp"]
         }
     }
 }
